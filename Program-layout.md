@@ -15,7 +15,9 @@ $ entry indicates the name of the entry method.
 
 ^entry:main.
 
-$ variables can be set outside of the entry method and can be accessed from within a method. $
+$ variables can be set outside of the entry method and 
+  can be accessed from within a method. $
+
 @setvar:newvar-value.
 
 @method:main[
