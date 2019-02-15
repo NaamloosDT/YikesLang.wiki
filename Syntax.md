@@ -11,6 +11,10 @@ Example:
 ```
 @methodname:parameter1-parameter2-parameter3.
 ```
+Example without parameters:
+```
+@methodname.
+```
 
 ### If-statements
 If-statements are called as if these are methods. If-statements can an infinite number of boolean parameters. Instead of ending an if-statement with a `.`, you indicate the start of the contents of it with a `[` and end it with a `]`.
