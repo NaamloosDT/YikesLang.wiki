@@ -1,6 +1,6 @@
 Yikes has a weird syntax. That's easy to see. I don't expect anyone to write proper programs using this language, but it _should_ be as easy as some other languages.
 
-## Program layout
+## Syntax specification
 Yikes is written to ignore all line breaks and spaces. It's up to the developer what indentation style they prefer.
 
 Every call in Yikes is started with an `@` to start a call, and a `.` to end a call. 
