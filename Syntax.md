@@ -75,3 +75,13 @@ Example:
 ```
 
 As such, variables can also be passed to set names for new variables. This means variable names can easily get set dynamically.
+
+### Methods
+Methods in Yikes are set similar to contents of if/else statements:
+
+Example:
+```
+@method:methodname[
+
+].
+```
