@@ -82,6 +82,18 @@ Methods in Yikes are set similar to contents of if/else statements:
 Example:
 ```
 @method:methodname[
+    @methodname:parameter1-parameter2.
+].
+```
 
+### Comments
+Comments in Yikes start with a $ and end with a $.
+
+Example:
+```
+@method:methodname[
+    $ This is my super cool method $
+    $        Do you like it?       $
+    @methodname:parameter1-parameter2.
 ].
 ```
