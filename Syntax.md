@@ -1,4 +1,4 @@
-Yikes has a weird syntax. That's easy to see. I don't expect anyone to write proper programs using this language, but it _should_ be easier to master than some other esoteric languages.
+Yikes has a weird syntax. That's easy to see. I don't expect anyone to write proper programs using this language, but it _should_ be as easy as some other languages.
 
 ## Program layout
 Yikes is written to ignore all line breaks and spaces. It's up to the developer what indentation style they prefer.
