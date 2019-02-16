@@ -25,3 +25,6 @@ $ variables can be set outside of the entry method and
     @print:var~newvar.
 ].
 ```
+
+### File extension
+Yikes files use a `.yks` extension. Yikes scripts can have any extension, but `.yks. is preferred for consistency.
