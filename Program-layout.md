@@ -1,4 +1,5 @@
 When writing a program in Yikes, you are expected to start the file with metadata tags. Metadata is prefixed with a `^` and end with a `.`.
+Metadata may only be set at the beginning of a document. If it's set at the end, throw an error.
 
 Base program layout:
 ```
